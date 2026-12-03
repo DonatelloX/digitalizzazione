@@ -1,9 +1,9 @@
 {
-  "versione": "0.4.4",
-  "url": "https://github.com/DonatelloX/digitalizzazione/releases/download/v0.4.4/digitalCUP-0.4.4.pacchetto",
-  "sha256": "78295b99939b79b932a848cf77cc47c73cf825b706244433f045aebbff6c4d43",
-  "dimensione": 148913335,
-  "note": "Grafica nuova con tema chiaro o scuro. Tasto Novita. Corretto il numero della fattura che poteva sparire scegliendo un PDF tra piu' candidati. Elenco dei valori mancanti piu' affidabile. Avviso se un Excel e' aperto. L'All. 3 corretto durante il lavoro viene riletto.",
-  "data": "2026-11-06",
-  "firma": "YO3GC8Qt3HePi9sDg/9wrhHO/hTvhuq5RQoi17lMHs+3mzFKGXAvZlEjyX9nq/NKTymcelUcDM9SJwEShotpDw=="
+  "versione": "0.4.5",
+  "url": "https://github.com/DonatelloX/digitalizzazione/releases/download/v0.4.5/digitalCUP-0.4.5.pacchetto",
+  "sha256": "eb0ba96786a0417300e0bcff1f84795a380730334bc0ce366956cffa4427a405",
+  "dimensione": 148932330,
+  "note": "Documenti con il nome sbagliato riconosciuti dal contenuto, con conferma (fattura, DURC, liberatoria Agenzia Entrate). Segnala un problema allega piu' file utili.",
+  "data": "2026-12-03",
+  "firma": "eoXu2JS1uXfjiKnFaLCAh97X2JSbxCPu5wte8eTdmQGosjNJ+8RqXjbO5x7B/7hXcu4/4iYdPhC/2uW/A2+GBQ=="
 }
